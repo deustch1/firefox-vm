@@ -1,0 +1,13 @@
+{
+  "image": "lscr.io/linuxserver/firefox:latest",
+  "forwardPorts": [3000],
+  "portsAttributes": {
+    "3000": {
+      "label": "FireFox",
+      "onAutoForward": "openBrowser"
+    }
+  },
+  "lifecycleHooks": {
+    "postStartCommand": "echo 'FireFox container started, open the forwarded port 3000 in your browser.'"
+  }
+}
