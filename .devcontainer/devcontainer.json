@@ -1,13 +1,12 @@
 {
+  "name": "Firefox in Codespaces",
   "image": "lscr.io/linuxserver/firefox:latest",
-  "forwardPorts": [3000],
+  "runArgs": ["--cap-add=NET_ADMIN"],
   "portsAttributes": {
-    "3000": {
-      "label": "FireFox",
-      "onAutoForward": "openBrowser"
+    "5800": {
+      "label": "Firefox GUI",
+      "onAutoForward": "openPreview"
     }
   },
-  "lifecycleHooks": {
-    "postStartCommand": "echo 'FireFox container started, open the forwarded port 3000 in your browser.'"
-  }
+  "remoteUser": "abc"
 }
